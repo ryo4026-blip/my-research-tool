@@ -46,7 +46,9 @@ h1,h2,h3{font-family:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",ser
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding:0;list-style:none}
 .chips li{background:#ffffff14;border:1px solid #ffffff26;border-radius:6px;padding:2px 10px;font-size:15px}
 .cars{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
-.cars li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed #ffffff30;padding-bottom:6px}
+.cars li{display:grid;gap:2px;border-bottom:1px dashed #ffffff30;padding-bottom:8px}
+.cars .r{display:flex;justify-content:space-between;gap:10px}
+.cars small{color:#c9c3d6;font-size:14px}
 .cars b{font-weight:700}
 .facts .note{color:#c9c3d6;font-size:15px;margin:8px 0 0}
 .facts .stay{font-size:17px;font-weight:700;margin-top:12px}
@@ -181,7 +183,7 @@ footer{background:var(--ai);color:#c9c3d6;text-align:center;font-size:14px}
 <section class="band facts">
  <div class="wrap">
   <div>
-   <h2>メンバー（暫定）</h2>
+   <h2>メンバー</h2>
    <div class="big">11<small>名</small></div>
    <ul class="chips" id="members"></ul>
   </div>
@@ -189,8 +191,8 @@ footer{background:var(--ai);color:#c9c3d6;text-align:center;font-size:14px}
    <h2>車両</h2>
    <div class="big">2<small>台</small></div>
    <ul class="cars">
-    <li><b>VOXY</b><span>運転：凌</span></li>
-    <li><b>ハイラックス</b><span>運転：慧太</span></li>
+    <li><div class="r"><b>VOXY</b><span>運転：凌</span></div><small>夫婦・カップル組 6人：凌・美結・優司・希美・陸斗・彩乃</small></li>
+    <li><div class="r"><b>HILUX</b><span>運転：慧太</span></div><small>5人：慧太・汐羅・駿・宮尾・福田</small></li>
    </ul>
   </div>
   <div>
@@ -221,11 +223,12 @@ footer{background:var(--ai);color:#c9c3d6;text-align:center;font-size:14px}
      <div class="tm">AM 6:00</div>
      <div>
       <h3>優司・希美宅（アパート）に集合</h3>
-      <p>荷物をVOXYかハイラックスに載せて乗車</p>
+      <p>荷物をVOXYかHILUXに載せて乗車</p>
       <ul>
        <li>凌・美結・ふくたろう・みやおくん：前日に名和家（凌の実家）で集合</li>
        <li>陸斗・彩乃：前日に優司・希美宅に泊まる？ <span class="tag k">要確認</span></li>
-       <li>汐羅・駿・慧太：当日、乗り合わせで集合</li>
+       <li>汐羅・駿：当日、乗り合わせで集合</li>
+       <li>慧太：当日、HILUXで集合</li>
       </ul>
      </div>
     </li>
