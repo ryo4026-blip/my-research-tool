@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>京都旅行 旅のしおり</title>
-<meta name="claude:search" content="2泊3日の京都・奈良旅行のしおり。日ごとの時間と行き先を、写真つきの行程表で一目で分かるようにまとめたページ。白地に山並みと五重塔・鳥居・鹿の絵と青海波の帯、明朝体の見出し、日ごとに和色で色分け。旅程表、行程表、旅のしおり。">
+<meta name="claude:search" content="2泊3日の京都・奈良旅行のしおり。日ごとの時間と行き先を、写真つきの行程表で一目で分かるようにまとめたページ。白地に、夜の清水寺・雪の金閣寺・奈良の鹿・紅葉の清水の舞台の写真を組んだ大きな見出し、明朝体の見出し、日ごとに和色で色分け。旅程表、行程表、旅のしおり。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -26,16 +26,18 @@ h1,h2,h3{margin:0;line-height:1.2}
 .tag{display:inline-block;font-size:12.5px;font-weight:700;padding:0 8px;border-radius:999px;border:1px solid var(--warn);color:var(--warn);line-height:1.7;white-space:nowrap;vertical-align:1px}
 
 /* header */
-header{background:var(--bg);color:var(--ink);padding-bottom:0!important}
-.scene{display:block;width:100%;height:clamp(60px,9vw,96px);margin-top:14px}
-.nami{height:16px;background-color:light-dark(#fff,#14171f);background-image:radial-gradient(circle at 50% 100%,transparent 6px,light-dark(#2f4f8f,#6d86bd) 6px 7.5px,transparent 7.5px 10.5px,light-dark(#2f4f8f,#6d86bd) 10.5px 12px,transparent 12px);background-size:24px 14px;background-repeat:repeat-x;background-position:0 100%;border-bottom:3px solid light-dark(#2f4f8f,#6d86bd)}
-header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 28px;align-items:end}
-.kicker{display:inline-block;background:#c4412c;color:#fff;font-weight:700;font-size:14px;padding:2px 10px;border-radius:4px}
-h1{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;font-size:clamp(36px,6vw,52px);margin-top:10px}
-header .date{margin:8px 0 0;font-weight:700;font-size:clamp(15px,2vw,18px);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
-header .date{color:var(--mute)}
+header{padding-bottom:0!important}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.42fr);grid-template-rows:repeat(3,minmax(0,1fr));gap:6px;height:clamp(340px,40vw,430px);border-radius:16px;overflow:hidden}
+.hero img{display:block;width:100%;height:100%;object-fit:cover}
+.hero .main{grid-row:1/4;position:relative}
+.hero .main img{object-position:70% 50%}
+.hero .cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:clamp(18px,3vw,32px);color:#fff;background:linear-gradient(90deg,rgb(8 12 30/.82),rgb(8 12 30/.45) 55%,transparent),linear-gradient(0deg,rgb(8 12 30/.6),transparent 60%)}
+.kicker{align-self:flex-start;display:inline-block;background:#c4412c;color:#fff;font-weight:700;font-size:14px;padding:2px 10px;border-radius:4px}
+h1{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;font-size:clamp(36px,6vw,58px);text-shadow:0 2px 12px rgb(0 0 0/.4)}
+header .date{margin:0;font-weight:700;font-size:clamp(15px,2vw,18px);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+header .tag{border-color:#ffb3a3;color:#ffb3a3}
 .sum{display:flex;gap:8px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
-.sum a{display:grid;text-decoration:none;color:#fff;border-radius:10px;padding:8px 14px;min-width:104px;min-height:44px}
+.sum a{display:grid;text-decoration:none;color:#fff;border-radius:10px;border:1px solid rgb(255 255 255/.35);padding:8px 14px;min-width:104px;min-height:44px}
 .sum a b{font-size:20px;line-height:1.2}
 .sum a span{font-size:13px;opacity:.9}
 .sum a:focus-visible{outline:3px solid #fff;outline-offset:2px}
@@ -46,7 +48,6 @@ header .date{color:var(--mute)}
 .day{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:120px minmax(0,1fr)}
 .dl{color:#fff;padding:18px 14px;display:flex;flex-direction:column;gap:2px}
 .d1 .dl{background-color:var(--d1)}.d2 .dl{background-color:var(--d2)}.d3 .dl{background-color:var(--d3)}
-.dl{background-image:conic-gradient(#ffffff14 25%,transparent 0 50%,#ffffff14 0 75%,transparent 0);background-size:24px 24px}
 .dl b{font-size:26px;font-weight:900;line-height:1.1}
 .dl span{font-size:15px;font-weight:700}
 .dl em{font-style:normal;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:30px;margin-top:8px;line-height:1}
@@ -108,7 +109,7 @@ figcaption{font-size:12.5px;color:var(--mute);margin-top:3px;text-align:center}
 footer{text-align:center;color:var(--mute);font-size:14px;padding-top:0}
 
 @media(max-width:720px){
- header .wrap{grid-template-columns:1fr}
+ .hero{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr) 92px;height:auto}.hero .main{grid-row:auto;grid-column:1/4;min-height:330px}
  .day{grid-template-columns:1fr}
  .dl{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:12px 16px}
  .dl em{margin:0 0 0 auto;font-size:24px}
@@ -125,8 +126,8 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding-top:0}
  :root{color-scheme:light}
  body{font-size:11.5px;line-height:1.5;padding:7mm 7mm 3mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
  .band{padding:0 0 8px!important}
- header.band{padding:0!important;margin-bottom:10px}.scene{height:48px;margin-top:6px}.nami{height:12px;background-size:18px 11px}
- h1{font-size:34px;margin-top:6px}.kicker{font-size:11px}header .date{font-size:12px;margin-top:4px}
+ header.band{padding:0!important;margin-bottom:10px}.hero{height:190px;border-radius:10px;gap:4px}.hero .cap{padding:14px 18px;gap:6px}
+ h1{font-size:36px}.kicker{font-size:11px}header .date{font-size:12px;margin-top:4px}
  .sum a{padding:4px 10px;min-width:0;min-height:0}.sum a b{font-size:14px}.sum a span{font-size:10px}
  .days{gap:10px}
  .day{grid-template-columns:78px minmax(0,1fr);border-radius:10px;break-inside:avoid}
@@ -151,34 +152,26 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding-top:0}
 <body>
 
 <header class="band">
- <div class="wrap">
-  <div>
-   <span class="kicker">旅の栞</span>
-   <h1>京都旅行 予定表</h1>
-   <p class="date">2027年2月12日（金）〜14日（日）・2泊3日 <span class="tag">暫定版</span></p>
+ <div class="wrap hero">
+  <div class="main">
+   <img src="img/h_kiyomizu_night.jpg" width="547" height="365" alt="夜の清水寺の三重塔と京都の街">
+   <div class="cap">
+    <span class="kicker">旅の栞</span>
+    <div>
+     <h1>京都旅行 予定表</h1>
+     <p class="date">2027年2月12日（金）〜14日（日）・2泊3日 <span class="tag">暫定版</span></p>
+    </div>
+    <ul class="sum">
+     <li><a class="s1" href="#day1"><span>1日目 2/12（金）</span><b>奈良</b></a></li>
+     <li><a class="s2" href="#day2"><span>2日目 2/13（土）</span><b>京都</b></a></li>
+     <li><a class="s3" href="#day3"><span>3日目 2/14（日）</span><b>帰宅</b></a></li>
+    </ul>
+   </div>
   </div>
-  <ul class="sum">
-   <li><a class="s1" href="#day1"><span>1日目 2/12（金）</span><b>奈良</b></a></li>
-   <li><a class="s2" href="#day2"><span>2日目 2/13（土）</span><b>京都</b></a></li>
-   <li><a class="s3" href="#day3"><span>3日目 2/14（日）</span><b>帰宅</b></a></li>
-  </ul>
+  <img src="img/h_kinkaku.jpg" width="547" height="365" alt="雪の金閣寺">
+  <img src="img/h_shika.jpg" width="547" height="365" alt="紅葉と奈良の鹿">
+  <img src="img/h_kiyomizu_aki.jpg" width="528" height="378" alt="夕日と紅葉の清水の舞台">
  </div>
- <svg class="scene" viewBox="0 0 1200 96" preserveAspectRatio="xMidYMax slice" role="img" aria-label="山並みと五重塔、鳥居、鹿の絵">
-  <path d="M0 80 C120 40 220 36 330 62 C430 30 560 24 680 58 C790 34 900 28 1010 54 C1090 38 1150 40 1200 48 V96 H0Z" fill="light-dark(#ece7dc,#252a36)"/>
-  <path d="M0 88 C160 64 300 62 460 80 C620 62 780 64 940 82 C1060 70 1140 70 1200 76 V96 H0Z" fill="light-dark(#ddd5c5,#2d3341)"/>
-  <circle cx="820" cy="34" r="18" fill="#c4412c" opacity=".85"/>
-  <g fill="#c4412c"><rect x="226" y="52" width="6" height="40"/><rect x="262" y="52" width="6" height="40"/><rect x="218" y="56" width="58" height="4"/><path d="M210 50 Q247 44 284 50 L286 44 Q247 38 208 44Z"/></g>
-  <path d="M208 44 Q247 36 286 44 L287 40 Q247 32 207 40Z" fill="light-dark(#2b2f3a,#cfd3df)"/>
-  <g fill="light-dark(#2b2f3a,#cfd3df)">
-   <rect x="1001" y="10" width="2" height="22"/>
-   <path d="M980 40 Q1002 34 1024 40 L1018 34 H986Z"/><rect x="990" y="40" width="24" height="8"/>
-   <path d="M976 54 Q1002 46 1028 54 L1021 48 H983Z"/><rect x="988" y="54" width="28" height="8"/>
-   <path d="M972 68 Q1002 60 1032 68 L1024 62 H980Z"/><rect x="986" y="68" width="32" height="9"/>
-   <path d="M968 82 Q1002 74 1036 82 L1028 76 H976Z"/><rect x="984" y="82" width="36" height="10"/>
-  </g>
-  <g fill="light-dark(#6b4a35,#b99a80)"><ellipse cx="452" cy="80" rx="13" ry="6"/><path d="M462 78 l5 -11 h5 l-3 13z"/><ellipse cx="470" cy="66" rx="5" ry="3"/><rect x="442" y="83" width="2.5" height="10"/><rect x="458" y="83" width="2.5" height="10"/><path d="M468 63 l-3 -6 M471 63 l2 -7" stroke="light-dark(#6b4a35,#b99a80)" stroke-width="1.5"/></g>
- </svg>
- <div class="nami"></div>
 </header>
 
 <main class="band">
