@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>京都旅行 旅のしおり</title>
+<meta name="claude:search" content="2泊3日の京都・奈良旅行のしおり。日ごとの時間と行き先を、写真つきの行程表で一目で分かるようにまとめたページ。白地に山並みと五重塔・鳥居・鹿の絵と青海波の帯、明朝体の見出し、日ごとに和色で色分け。旅程表、行程表、旅のしおり。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#14171f);
+--paper:light-dark(#ffffff,#1d212c);
+--ink:light-dark(#1f2433,#eee9dd);
+--mute:light-dark(#5f6472,#a9adbb);
+--line:light-dark(#e3dccd,#2f3442);
+--d1:#4f7a34;--d2:#c4412c;--d3:#2f4f8f;--warn:light-dark(#c4412c,#ff8a73)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.65 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.2}
+.band{padding-block:clamp(20px,3.5vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin-inline:auto}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:0 8px;border-radius:999px;border:1px solid var(--warn);color:var(--warn);line-height:1.7;white-space:nowrap;vertical-align:1px}
+
+/* header */
+header{background:var(--bg);color:var(--ink);padding-bottom:0!important}
+.scene{display:block;width:100%;height:clamp(60px,9vw,96px);margin-top:14px}
+.nami{height:16px;background-color:light-dark(#fff,#14171f);background-image:radial-gradient(circle at 50% 100%,transparent 6px,light-dark(#2f4f8f,#6d86bd) 6px 7.5px,transparent 7.5px 10.5px,light-dark(#2f4f8f,#6d86bd) 10.5px 12px,transparent 12px);background-size:24px 14px;background-repeat:repeat-x;background-position:0 100%;border-bottom:3px solid light-dark(#2f4f8f,#6d86bd)}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 28px;align-items:end}
+.kicker{display:inline-block;background:#c4412c;color:#fff;font-weight:700;font-size:14px;padding:2px 10px;border-radius:4px}
+h1{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;font-size:clamp(36px,6vw,52px);margin-top:10px}
+header .date{margin:8px 0 0;font-weight:700;font-size:clamp(15px,2vw,18px);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+header .date{color:var(--mute)}
+.sum{display:flex;gap:8px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.sum a{display:grid;text-decoration:none;color:#fff;border-radius:10px;padding:8px 14px;min-width:104px;min-height:44px}
+.sum a b{font-size:20px;line-height:1.2}
+.sum a span{font-size:13px;opacity:.9}
+.sum a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.s1{background:var(--d1)}.s2{background:var(--d2)}.s3{background:var(--d3)}
+
+/* day */
+.days{display:grid;gap:22px}
+.day{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:120px minmax(0,1fr)}
+.dl{color:#fff;padding:18px 14px;display:flex;flex-direction:column;gap:2px}
+.d1 .dl{background-color:var(--d1)}.d2 .dl{background-color:var(--d2)}.d3 .dl{background-color:var(--d3)}
+.dl{background-image:conic-gradient(#ffffff14 25%,transparent 0 50%,#ffffff14 0 75%,transparent 0);background-size:24px 24px}
+.dl b{font-size:26px;font-weight:900;line-height:1.1}
+.dl span{font-size:15px;font-weight:700}
+.dl em{font-style:normal;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:30px;margin-top:8px;line-height:1}
+.db{padding:16px 20px}
+ol.tl{list-style:none;margin:0;padding:0}
+.tl>li{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:14px;padding:12px 0;border-top:1px dashed var(--line);align-items:start}
+.tl>li:first-child{border-top:0;padding-top:2px}
+time{font-weight:900;font-size:18px;line-height:1.3;text-align:right;white-space:nowrap}
+.d1 time{color:var(--d1)}.d2 time{color:var(--warn)}.d3 time{color:light-dark(var(--d3),#9fb6e8)}
+.d1 time{color:light-dark(var(--d1),#9cc77c)}
+.tl h3{font-size:19px;font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800}
+.tl p{margin:2px 0 0;color:var(--mute)}
+.tl ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:4px}
+.tl ul li{color:var(--mute);padding-left:16px;position:relative}
+.tl ul li::before{content:"";position:absolute;left:3px;top:.7em;width:6px;height:6px;border-radius:50%;background:currentColor}
+.tl ul b{color:var(--ink)}
+figure{margin:0;width:180px}
+figure .ph{display:block;width:100%;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--line)}
+figure .ph>*{display:block;width:100%;height:100%;object-fit:cover}
+figcaption{font-size:12.5px;color:var(--mute);margin-top:3px;text-align:center}
+.lead{margin:0 0 12px;font-weight:700}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,240px));gap:12px;margin-bottom:14px}
+.pair figure{width:auto}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,200px));gap:10px;margin-top:10px}
+.trio figure{width:auto}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:6px}
+.grp{border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.grp h3{font-size:16px;font-weight:900;margin-bottom:4px}
+.grp p{margin:0;color:var(--mute)}
+.grp p b{color:var(--ink)}
+.ar{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;align-items:center;margin:4px 0 8px}
+.ar figure{width:auto}
+.m h3{color:light-dark(#2f4f8f,#9fb6e8)}
+.mini{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:6px}
+.mini li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:10px;align-items:start}
+.mini time{font-size:15px;text-align:right;color:light-dark(#b0505f,#f3a7b8)}
+.mini time small{display:block;font-size:11px;font-weight:700}
+.mini p{margin:0;color:var(--mute);line-height:1.5}
+.mini p b{color:var(--ink)}.w h3{color:light-dark(#b0505f,#f3a7b8)}
+
+/* info */
+.info{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:14px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h2{font-size:15px;font-weight:900;color:var(--mute);margin-bottom:6px}
+.num{font-size:26px;font-weight:900;line-height:1}
+.num small{font-size:14px;margin-left:2px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;list-style:none;margin:8px 0 0;padding:0}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:0 8px;font-size:13px}
+.car{display:grid;grid-template-columns:110px minmax(0,1fr);gap:2px 12px;align-items:center;padding:6px 0}
+.car+.car{border-top:1px dashed var(--line)}
+.car img{grid-row:span 2;width:100%;height:auto}
+.car b{font-size:15px}.car b span{font-weight:500;color:var(--mute);font-size:13px;margin-left:8px}
+.car small{color:var(--mute);font-size:13px;line-height:1.5}
+.stay{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:center}
+.stay figure{width:auto}
+.stay b{font-size:16px;line-height:1.4;display:block}
+.stay small{color:var(--mute);font-size:13px}
+footer{text-align:center;color:var(--mute);font-size:14px;padding-top:0}
+
+@media(max-width:720px){
+ header .wrap{grid-template-columns:1fr}
+ .day{grid-template-columns:1fr}
+ .dl{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:12px 16px}
+ .dl em{margin:0 0 0 auto;font-size:24px}
+ .tl>li{grid-template-columns:58px minmax(0,1fr)}
+ .tl>li>figure{grid-column:2;width:min(100%,260px)}
+ time{font-size:16px}
+ .info{grid-template-columns:1fr}
+}
+@media(max-width:460px){.split{grid-template-columns:1fr}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+@page{size:A4;margin:0}
+@media print{
+ *{box-shadow:none!important}
+ :root{color-scheme:light}
+ body{font-size:11.5px;line-height:1.5;padding:7mm 7mm 3mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .band{padding:0 0 8px!important}
+ header.band{padding:0!important;margin-bottom:10px}.scene{height:48px;margin-top:6px}.nami{height:12px;background-size:18px 11px}
+ h1{font-size:34px;margin-top:6px}.kicker{font-size:11px}header .date{font-size:12px;margin-top:4px}
+ .sum a{padding:4px 10px;min-width:0;min-height:0}.sum a b{font-size:14px}.sum a span{font-size:10px}
+ .days{gap:10px}
+ .day{grid-template-columns:78px minmax(0,1fr);border-radius:10px;break-inside:avoid}
+ .dl{padding:10px 10px}.dl b{font-size:17px}.dl span{font-size:11px}.dl em{font-size:20px;margin-top:4px}
+ .db{padding:10px 14px}
+ .tl>li{grid-template-columns:54px minmax(0,1fr) auto;gap:10px;padding:8px 0}
+ time{font-size:14px}.tl h3{font-size:14.5px}.tl ul{gap:1px;margin-top:2px}
+ figure{width:130px}figcaption{font-size:9px;margin-top:1px}figure .ph{border-radius:6px}
+ .pair{gap:10px;margin-bottom:10px;grid-template-columns:repeat(2,130px)}
+ .lead{margin-bottom:6px}
+ .trio{grid-template-columns:repeat(3,108px);gap:8px;margin-top:6px}
+ .split{gap:8px}.mini{gap:3px}.mini li{grid-template-columns:40px minmax(0,1fr);gap:6px}.mini time{font-size:11.5px}.mini time small{font-size:8.5px}.ar{grid-template-columns:70px minmax(0,1fr);gap:8px;margin:2px 0 4px}.grp{padding:8px 12px}.grp h3{font-size:13px;margin-bottom:2px}
+ .tag{font-size:9px;padding:0 5px}
+ .info{gap:10px;margin-top:2px}.box{padding:10px 12px;border-radius:10px}.box h2{font-size:11px;margin-bottom:2px}
+ .num{font-size:20px}.chips li{font-size:10px;padding:0 6px}
+ .car{grid-template-columns:90px minmax(0,1fr);padding:4px 0}.car b{font-size:12px}.car b span{font-size:10px}.car small{font-size:9.5px}
+ .stay{grid-template-columns:96px minmax(0,1fr);gap:10px}.stay b{font-size:12.5px}.stay small{font-size:10px}
+ footer{font-size:9.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <div>
+   <span class="kicker">旅の栞</span>
+   <h1>京都旅行 予定表</h1>
+   <p class="date">2027年2月12日（金）〜14日（日）・2泊3日 <span class="tag">暫定版</span></p>
+  </div>
+  <ul class="sum">
+   <li><a class="s1" href="#day1"><span>1日目 2/12（金）</span><b>奈良</b></a></li>
+   <li><a class="s2" href="#day2"><span>2日目 2/13（土）</span><b>京都</b></a></li>
+   <li><a class="s3" href="#day3"><span>3日目 2/14（日）</span><b>帰宅</b></a></li>
+  </ul>
+ </div>
+ <svg class="scene" viewBox="0 0 1200 96" preserveAspectRatio="xMidYMax slice" role="img" aria-label="山並みと五重塔、鳥居、鹿の絵">
+  <path d="M0 80 C120 40 220 36 330 62 C430 30 560 24 680 58 C790 34 900 28 1010 54 C1090 38 1150 40 1200 48 V96 H0Z" fill="light-dark(#ece7dc,#252a36)"/>
+  <path d="M0 88 C160 64 300 62 460 80 C620 62 780 64 940 82 C1060 70 1140 70 1200 76 V96 H0Z" fill="light-dark(#ddd5c5,#2d3341)"/>
+  <circle cx="820" cy="34" r="18" fill="#c4412c" opacity=".85"/>
+  <g fill="#c4412c"><rect x="226" y="52" width="6" height="40"/><rect x="262" y="52" width="6" height="40"/><rect x="218" y="56" width="58" height="4"/><path d="M210 50 Q247 44 284 50 L286 44 Q247 38 208 44Z"/></g>
+  <path d="M208 44 Q247 36 286 44 L287 40 Q247 32 207 40Z" fill="light-dark(#2b2f3a,#cfd3df)"/>
+  <g fill="light-dark(#2b2f3a,#cfd3df)">
+   <rect x="1001" y="10" width="2" height="22"/>
+   <path d="M980 40 Q1002 34 1024 40 L1018 34 H986Z"/><rect x="990" y="40" width="24" height="8"/>
+   <path d="M976 54 Q1002 46 1028 54 L1021 48 H983Z"/><rect x="988" y="54" width="28" height="8"/>
+   <path d="M972 68 Q1002 60 1032 68 L1024 62 H980Z"/><rect x="986" y="68" width="32" height="9"/>
+   <path d="M968 82 Q1002 74 1036 82 L1028 76 H976Z"/><rect x="984" y="82" width="36" height="10"/>
+  </g>
+  <g fill="light-dark(#6b4a35,#b99a80)"><ellipse cx="452" cy="80" rx="13" ry="6"/><path d="M462 78 l5 -11 h5 l-3 13z"/><ellipse cx="470" cy="66" rx="5" ry="3"/><rect x="442" y="83" width="2.5" height="10"/><rect x="458" y="83" width="2.5" height="10"/><path d="M468 63 l-3 -6 M471 63 l2 -7" stroke="light-dark(#6b4a35,#b99a80)" stroke-width="1.5"/></g>
+ </svg>
+ <div class="nami"></div>
+</header>
+
+<main class="band">
+ <div class="wrap days">
+
+  <section class="day d1" id="day1">
+   <div class="dl"><b>1日目</b><span>2/12（金）</span><em>奈良</em></div>
+   <div class="db">
+    <ol class="tl">
+     <li><time>6:00</time><div>
+      <h3>優司・希美宅（アパート）に集合・出発</h3>
+      <p>荷物をVOXYかHILUXに載せて乗車</p>
+      <ul>
+       <li><b>VOXY</b>：凌・美結は前日に名和家（凌の実家）に泊まり、VOXYで優司・希美宅へ。6:00に優司・希美が乗車</li>
+       <li><b>VOXY</b>：陸斗・彩乃は当日の朝に拾う <span class="tag">順番・時間 未定</span></li>
+       <li><b>HILUX</b>：慧太が汐羅・駿・宮尾・福田を順番に拾う <span class="tag">順番 未定</span></li>
+      </ul>
+     </div></li>
+     <li><time>6:00<br>すぎ</time><div>
+      <h3>伊那インター前ローソンで2台合流</h3>
+      <p>VOXYとHILUXがここで合流して奈良へ <span class="tag">時間 未定</span></p>
+     </div></li>
+     <li><time>日中</time><div>
+      <h3>東大寺・奈良公園</h3>
+      <p>大仏と鹿。ほかの行き先や昼ごはんはこれから決める <span class="tag">未定</span></p>
+      <div class="trio">
+       <figure><span class="ph"><img src="img/daibutsuden.jpg" width="480" height="360" alt="東大寺の大仏殿"></span><figcaption>大仏殿</figcaption></figure>
+       <figure><span class="ph"><img src="img/daibutsu.jpg" width="480" height="360" alt="東大寺の大仏"></span><figcaption>奈良の大仏</figcaption></figure>
+       <figure><span class="ph"><img src="img/shika.jpg" width="480" height="360" alt="奈良公園の鹿と浮見堂"></span><figcaption>奈良公園の鹿</figcaption></figure>
+      </div>
+     </div>
+      
+     </li>
+     <li><time>夕方〜</time><div>
+      <h3>宿へ移動・チェックイン</h3>
+      <p>京都・湯の花温泉 松園荘 保津川亭</p>
+     </div></li>
+    </ol>
+   </div>
+  </section>
+
+  <section class="day d2" id="day2">
+   <div class="dl"><b>2日目</b><span>2/13（土）</span><em>京都</em></div>
+   <div class="db">
+    <p class="lead">日中は男性陣と女性陣で別行動。男性陣は坐禅とマイベア、女性陣は着物で清水寺・祇園へ。夜は宿で全員合流。</p>
+    <div class="split">
+     <div class="grp m">
+      <h3>男性陣（8人）</h3>
+      <div class="ar"><figure><span class="ph"><img src="img/zazen.jpg" width="480" height="360" alt="坐禅体験の様子"></span></figure>
+       <p><b>11:30〜 坐禅体験</b><br>8人・予約済み（汐羅） <span class="tag">お寺の名前 確認中</span></p></div>
+      <div class="ar"><figure><span class="ph"><img src="img/mybear.jpg" width="480" height="360" alt="マイベアの体験の様子"></span></figure>
+       <p><b>13:30〜 マイベア</b><br>白いベアに絵の具を流してつくる体験・8人</p></div>
+      <p><b>プライベートサウナ</b>　場所は後で決める <span class="tag">未定</span></p>
+     </div>
+     <div class="grp w">
+      <h3>女性陣（3人）　着物で清水寺・祇園</h3>
+      <ol class="mini">
+       <li><time>8:30</time><p><b>宿を出発</b><br>JR亀岡駅 北口まで送ってもらう → 電車で京都・清水寺方面へ</p></li>
+       <li><time>10:40</time><p><b>着付け（清水寺店）</b><br>予約済み・1時間くらい</p></li>
+       <li><time>11:40<small>ごろ</small></time><p><b>お守り作り（両足院）</b><br>予約不要・2時間くらい</p></li>
+       <li><time>13:40<small>ごろ</small></time><p><b>着物で食べ歩き・お昼</b><br>清水寺〜祇園のあたり <span class="tag">場所 未定</span></p></li>
+       <li><time>15:00<small>ごろ</small></time><p><b>着物を返して亀岡駅へ</b><br>店から亀岡駅まで電車で1時間くらい見ておく</p></li>
+       <li><time>16:40</time><p><b>JR亀岡駅発のバスで宿へ</b></p></li>
+      </ol>
+     </div>
+    </div>
+    <ol class="tl">
+     <li><time>夜</time><div>
+      <h3>宿で夕食・全員合流</h3>
+      <p>京都・湯の花温泉 松園荘 保津川亭</p>
+     </div></li>
+    </ol>
+   </div>
+  </section>
+
+  <section class="day d3" id="day3">
+   <div class="dl"><b>3日目</b><span>2/14（日）</span><em>帰宅</em></div>
+   <div class="db">
+    <ol class="tl">
+     <li><time>午前</time><div>
+      <h3>チェックアウト・京都を少し観光</h3>
+      <p>行き先はこれから決める <span class="tag">未定</span></p>
+     </div></li>
+     <li><time>午後〜</time><div>
+      <h3>帰宅</h3>
+      <p>帰りの時間はこれから決める <span class="tag">未定</span></p>
+     </div></li>
+    </ol>
+   </div>
+  </section>
+
+  <div class="info">
+   <div class="box">
+    <h2>参加者</h2>
+    <div class="num">11<small>人</small></div>
+    <ul class="chips" id="members"></ul>
+   </div>
+   <div class="box">
+    <h2>車両</h2>
+    <div class="car">
+     <img src="img/voxy.png" width="600" height="257" alt="VOXYのイラスト">
+     <b>VOXY<span>運転：凌</span></b>
+     <small>夫婦・カップル組 6人：凌・美結・優司・希美・陸斗・彩乃</small>
+    </div>
+    <div class="car">
+     <img src="img/hilux.png" width="600" height="236" alt="HILUXのイラスト">
+     <b>HILUX<span>運転：慧太</span></b>
+     <small>5人：慧太・汐羅・駿・宮尾・福田</small>
+    </div>
+   </div>
+   <div class="box">
+    <h2>宿泊</h2>
+    <div class="stay">
+     <figure><span class="ph" data-photo="yado"><svg viewBox="0 0 160 120" aria-hidden="true"><rect width="160" height="120" fill="#dfe8ef"/><path d="M0 60 Q40 30 80 50 Q120 28 160 46 V120 H0Z" fill="#7f9a78"/><path d="M0 96 Q80 86 160 98 V120 H0Z" fill="#6f9fbf"/><rect x="40" y="62" width="80" height="26" fill="#f1e6d2"/><path d="M32 64 L80 44 L128 64Z" fill="#4a3f38"/><g fill="#e9b35a"><rect x="50" y="70" width="12" height="10"/><rect x="74" y="70" width="12" height="10"/><rect x="98" y="70" width="12" height="10"/></g><path d="M134 84 q4 -6 0 -12 M142 84 q4 -6 0 -12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></span></figure>
+     <div><b>京都・湯の花温泉<br>松園荘 保津川亭</b><small>2泊・市街地まで車で約30分</small></div>
+    </div>
+   </div>
+  </div>
+
+ </div>
+</main>
+
+<footer class="band">宿の写真は仮のイラストです。予定はすべて暫定で、変更があり次第更新します。</footer>
+
+<script>
+{
+ const names=["名和凌","名和美結","井上希美","井上優司","宮島汐羅","西澤駿","唐澤陸斗","溝口彩乃","宮尾勇輝","福田洸希","唐澤慧太"];
+ const ul=document.getElementById("members");
+ for(const n of names){const li=document.createElement("li");li.textContent=n;ul.appendChild(li)}
+}
+</script>
+</body>
+</html>

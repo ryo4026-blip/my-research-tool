@@ -48,6 +48,8 @@ h1,h2,h3{font-family:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",ser
 .cars{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
 .cars li{display:grid;gap:2px;border-bottom:1px dashed #ffffff30;padding-bottom:8px}
 .cars .r{display:flex;justify-content:space-between;gap:10px}
+.cars .car{display:block;width:100%;max-width:200px;height:auto;margin:6px 0 8px}
+.cars .car.sh{margin-bottom:4px;padding-bottom:6px;box-sizing:content-box;background:radial-gradient(ellipse 50% 7px at 50% calc(100% - 7px),#b9bcc4,#8e929e 45%,transparent 100%)}
 .cars small{color:#c9c3d6;font-size:14px}
 .cars b{font-weight:700}
 .facts .note{color:#c9c3d6;font-size:15px;margin:8px 0 0}
@@ -191,14 +193,14 @@ footer{background:var(--ai);color:#c9c3d6;text-align:center;font-size:14px}
    <h2>車両</h2>
    <div class="big">2<small>台</small></div>
    <ul class="cars">
-    <li><div class="r"><b>VOXY</b><span>運転：凌</span></div><small>夫婦・カップル組 6人：凌・美結・優司・希美・陸斗・彩乃</small></li>
-    <li><div class="r"><b>HILUX</b><span>運転：慧太</span></div><small>5人：慧太・汐羅・駿・宮尾・福田</small></li>
+    <li><img class="car" src="img/voxy.png" width="600" height="264" alt="VOXYのイラスト"><div class="r"><b>VOXY</b><span>運転：凌</span></div><small>夫婦・カップル組 6人：凌・美結・優司・希美・陸斗・彩乃</small></li>
+    <li><img class="car sh" src="img/hilux.png" width="600" height="209" alt="HILUXのイラスト"><div class="r"><b>HILUX</b><span>運転：慧太</span></div><small>5人：慧太・汐羅・駿・宮尾・福田</small></li>
    </ul>
   </div>
   <div>
-   <h2>宿泊（暫定）</h2>
+   <h2>宿泊</h2>
    <div class="stay">京都・湯の花温泉<br>松園荘 保津川亭</div>
-   <p class="note">車から市街地まで約30分とアクセスが悪いため、変更予定</p>
+   <p class="note">2泊・市街地まで車で約30分</p>
   </div>
  </div>
 </section>
@@ -222,28 +224,34 @@ footer{background:var(--ai);color:#c9c3d6;text-align:center;font-size:14px}
     <li>
      <div class="tm">AM 6:00</div>
      <div>
-      <h3>優司・希美宅（アパート）に集合</h3>
+      <h3>優司・希美宅（アパート）に集合・出発</h3>
       <p>荷物をVOXYかHILUXに載せて乗車</p>
       <ul>
-       <li>凌・美結・ふくたろう・みやおくん：前日に名和家（凌の実家）で集合</li>
-       <li>陸斗・彩乃：前日に優司・希美宅に泊まる？ <span class="tag k">要確認</span></li>
-       <li>汐羅・駿：当日、乗り合わせで集合</li>
-       <li>慧太：当日、HILUXで集合</li>
+       <li><b>VOXY</b>：凌・美結は前日に名和家（凌の実家）に泊まり、VOXYで優司・希美宅へ。6:00に優司・希美が乗車</li>
+       <li><b>VOXY</b>：陸斗・彩乃は当日の朝に拾う <span class="tag k">順番・時間 未定</span></li>
+       <li><b>HILUX</b>：慧太が汐羅・駿・宮尾・福田を順番に拾う <span class="tag k">順番 未定</span></li>
       </ul>
+     </div>
+    </li>
+    <li>
+     <div class="tm">6:00すぎ</div>
+     <div>
+      <h3>伊那インター前ローソンで2台合流</h3>
+      <p>VOXYとHILUXがここで合流して奈良へ <span class="tag k">時間 未定</span></p>
      </div>
     </li>
     <li>
      <div class="tm">日中</div>
      <div>
-      <h3>奈良を観光</h3>
-      <p>具体的な場所はこれから決める <span class="tag k">未定</span></p>
+      <h3>奈良観光：東大寺・奈良公園</h3>
+      <p>大仏と鹿。ほかの行き先や昼ごはんはこれから決める <span class="tag k">未定</span></p>
      </div>
     </li>
     <li>
      <div class="tm">夕方〜</div>
      <div>
       <h3>宿へ移動・チェックイン</h3>
-      <p>京都・湯の花温泉 松園荘 保津川亭 <span class="tag k">暫定</span></p>
+      <p>京都・湯の花温泉 松園荘 保津川亭</p>
      </div>
     </li>
    </ol>
@@ -259,19 +267,32 @@ footer{background:var(--ai);color:#c9c3d6;text-align:center;font-size:14px}
     </div>
    </div>
    <div>
-    <p class="lead">男性陣と女性陣は別行動。行き先は暫定で、これから増える予定です。</p>
+    <p class="lead">日中は男性陣と女性陣で別行動。どちらも伏見稲荷大社と嵐山に寄り、夜は宿で全員合流。</p>
     <div class="split">
      <div class="grp">
       <h3><i style="background:#1d2a52;outline:2px solid var(--kin)"></i>男性陣</h3>
       <p class="act">プライベートサウナ</p>
       <p>場所は後で決める <span class="tag k">未定</span></p>
+      <p class="act" style="margin-top:12px">伏見稲荷大社・嵐山</p>
+      <p>回る順番・時間は未定</p>
      </div>
      <div class="grp">
       <h3><i style="background:var(--shu)"></i>女性陣</h3>
       <p class="act">陶芸体験？</p>
       <p><span class="tag k">暫定</span> 場所は未定 <span class="tag k">未定</span></p>
+      <p class="act" style="margin-top:12px">伏見稲荷大社・嵐山</p>
+      <p>回る順番・時間は未定</p>
      </div>
     </div>
+    <ol class="tl" style="margin-top:24px">
+     <li>
+      <div class="tm">夜</div>
+      <div>
+       <h3>宿で夕食・全員合流</h3>
+       <p>京都・湯の花温泉 松園荘 保津川亭</p>
+      </div>
+     </li>
+    </ol>
    </div>
   </section>
 
@@ -284,11 +305,22 @@ footer{background:var(--ai);color:#c9c3d6;text-align:center;font-size:14px}
      <div class="place">帰宅</div>
     </div>
    </div>
-   <div class="tbd">
-    <div><span class="tag k">未定</span></div>
-    <b>行き先・帰りの時間はこれから決める</b>
-    <span>決まり次第、追加します</span>
-   </div>
+   <ol class="tl">
+    <li>
+     <div class="tm">午前</div>
+     <div>
+      <h3>チェックアウト・京都を少し観光</h3>
+      <p>行き先はこれから決める <span class="tag k">未定</span></p>
+     </div>
+    </li>
+    <li>
+     <div class="tm">午後〜</div>
+     <div>
+      <h3>帰宅</h3>
+      <p>帰りの時間はこれから決める <span class="tag k">未定</span></p>
+     </div>
+    </li>
+   </ol>
   </section>
  </div>
 </main>
