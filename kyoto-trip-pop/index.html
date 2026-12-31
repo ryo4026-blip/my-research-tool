@@ -15,7 +15,7 @@
 --ink:light-dark(#1f2433,#eee9dd);
 --mute:light-dark(#5f6472,#a9adbb);
 --line:light-dark(#e3dccd,#2f3442);
---d1:#4f7a34;--d2:#c4412c;--d3:#2f4f8f;--warn:light-dark(#c4412c,#ff8a73)}
+--d1:#5a6b2c;--d2:#a8352a;--d3:#5b3d72;--gold:#b8955a;--warn:light-dark(#c4412c,#ff8a73)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -42,12 +42,15 @@ header .tag{border-color:#ffb3a3;color:#ffb3a3}
 .sum a span{font-size:13px;opacity:.9}
 .sum a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .s1{background:var(--d1)}.s2{background:var(--d2)}.s3{background:var(--d3)}
+.sum a{border-bottom:3px solid var(--gold)!important}
 
 /* day */
 .days{display:grid;gap:22px}
 .day{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:120px minmax(0,1fr)}
 .dl{color:#fff;padding:18px 14px;display:flex;flex-direction:column;gap:2px}
 .d1 .dl{background-color:var(--d1)}.d2 .dl{background-color:var(--d2)}.d3 .dl{background-color:var(--d3)}
+.dl{box-shadow:inset -3px 0 0 var(--gold)}
+.dl i{font-style:normal;font-family:"Shippori Mincho B1",serif;font-size:12px;letter-spacing:.2em;opacity:.85;margin-top:auto;padding-top:10px}
 .dl b{font-size:26px;font-weight:900;line-height:1.1}
 .dl span{font-size:15px;font-weight:700}
 .dl em{font-style:normal;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:30px;margin-top:8px;line-height:1}
@@ -56,8 +59,7 @@ ol.tl{list-style:none;margin:0;padding:0}
 .tl>li{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:14px;padding:12px 0;border-top:1px dashed var(--line);align-items:start}
 .tl>li:first-child{border-top:0;padding-top:2px}
 time{font-weight:900;font-size:18px;line-height:1.3;text-align:right;white-space:nowrap}
-.d1 time{color:var(--d1)}.d2 time{color:var(--warn)}.d3 time{color:light-dark(var(--d3),#9fb6e8)}
-.d1 time{color:light-dark(var(--d1),#9cc77c)}
+.d1 time{color:light-dark(var(--d1),#b5c27e)}.d2 time{color:light-dark(var(--d2),#f09a85)}.d3 time{color:light-dark(var(--d3),#c4a8dc)}
 .tl h3{font-size:19px;font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800}
 .tl p{margin:2px 0 0;color:var(--mute)}
 .tl ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:4px}
@@ -112,7 +114,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding-top:0}
  .hero{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr) 92px;height:auto}.hero .main{grid-row:auto;grid-column:1/4;min-height:330px}
  .day{grid-template-columns:1fr}
  .dl{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:12px 16px}
- .dl em{margin:0 0 0 auto;font-size:24px}
+ .dl em{margin:0 0 0 auto;font-size:24px}.dl i{display:none}.dl{box-shadow:inset 0 -3px 0 var(--gold)}
  .tl>li{grid-template-columns:58px minmax(0,1fr)}
  .tl>li>figure{grid-column:2;width:min(100%,260px)}
  time{font-size:16px}
@@ -178,7 +180,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding-top:0}
  <div class="wrap days">
 
   <section class="day d1" id="day1">
-   <div class="dl"><b>1日目</b><span>2/12（金）</span><em>奈良</em></div>
+   <div class="dl"><b>1日目</b><span>2/12（金）</span><em>奈良</em><i>抹茶</i></div>
    <div class="db">
     <ol class="tl">
      <li><time>6:00</time><div>
@@ -218,7 +220,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding-top:0}
   </section>
 
   <section class="day d2" id="day2">
-   <div class="dl"><b>2日目</b><span>2/13（土）</span><em>京都</em></div>
+   <div class="dl"><b>2日目</b><span>2/13（土）</span><em>京都</em><i>朱</i></div>
    <div class="db">
     <p class="lead">日中は男性陣と女性陣で別行動。男性陣は坐禅とマイベア、女性陣は着物で清水寺・祇園へ。夜は宿で全員合流。</p>
     <div class="split">
@@ -258,7 +260,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding-top:0}
   </section>
 
   <section class="day d3" id="day3">
-   <div class="dl"><b>3日目</b><span>2/14（日）</span><em>帰宅</em></div>
+   <div class="dl"><b>3日目</b><span>2/14（日）</span><em>帰宅</em><i>京紫</i></div>
    <div class="db">
     <ol class="tl">
      <li><time>午前</time><div>
